@@ -11,6 +11,8 @@
 
 **Читать прохождение:** [все концовки и достижения](Прохождение%20—%20все%20концовки%20и%20достижения.md)
 
+**Руководства в Steam:** [русификатор](https://steamcommunity.com/sharedfiles/filedetails/?id=3867845139) · [концовки и достижения](https://steamcommunity.com/sharedfiles/filedetails/?id=3867845404)
+
 **Перевод первой игры, DRAMAtical Murder:** [отдельная страница](https://github.com/yah1ikka-prog/dramatical-murder-ru)
 
 > Игра для взрослой аудитории: в ней есть насилие и тяжёлые темы. Перевод ничего не смягчает и не вырезает.
